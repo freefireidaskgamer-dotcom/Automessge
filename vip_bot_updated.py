@@ -16,8 +16,8 @@ from telethon.sessions import StringSession
 api_id = int(os.getenv("TG_API_ID", "32946015"))
 api_hash = os.getenv("TG_API_HASH", "318e71a31d57a9d0fa0b9c055ba16ede").strip()
 
-LOG_BOT_TOKEN = os.getenv("LOG_BOT_TOKEN", "9238275421:AAGfzrIaiRR4vADpdnRWB4tVDUtKZhz39b4").strip()
-ADMIN_CHAT_ID = int(os.getenv("LOG_CHAT_ID", "8731314485"))
+LOG_BOT_TOKEN = os.getenv("LOG_BOT_TOKEN", "8584918621:AAG9sksQn6enVx-aC-qFF5okG2Lq3B8bCF0").strip()
+ADMIN_CHAT_ID = int(os.getenv("LOG_CHAT_ID", "7161571409"))
 
 ENABLE_HEALTH_SERVER = os.getenv("ENABLE_HEALTH_SERVER", "1").strip() == "1"
 PORT = int(os.getenv("PORT", "8080"))
